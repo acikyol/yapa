@@ -7,3 +7,5 @@ Mikrofon izni: Android, telsizin USB ses kartından gelen sesi bu izinle verir. 
 Cihazda saklananlar: Çağrı işareti, konum karesi, ayarlar (seçilen DX Cluster sunucusu dahil), görüşme kütüğü ve alınan SSTV görüntüleri. Uygulama kaldırılınca silinir. Android yedeklemesi açıksa bu veriler kullanıcının kendi Google hesabına yedeklenebilir.
 Telsiz yayını: Kullanıcı yayın yaptığında çağrı işareti, iletiler ve APRS'te konum karesinin ortası telsizle herkese açık olarak gönderilir.
 USB ve bildirim izinleri: Telsize bağlanmak ve bağlantı sürerken bildirim göstermek için kullanılır.
+
+İletişim: 	yapa@acikyol.com
